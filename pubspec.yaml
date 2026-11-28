@@ -1,0 +1,95 @@
+# ==========================================================
+# RECIPE EXPLORER - FLUTTER PROJECT CONFIGURATION
+# FILE: pubspec.yaml
+#
+# PURPOSE:
+# 1. Define the application name and version.
+# 2. Configure Flutter and Dart dependencies.
+# 3. Register the student's profile photograph.
+#
+# FINAL EXAM:
+# Search for "EXAM CHANGE HERE" to find editable settings.
+# ==========================================================
+
+
+# ==========================================================
+# SECTION 1: PROJECT INFORMATION
+# ==========================================================
+
+# EXAM CHANGE HERE: Internal application package name.
+name: recipe_explorer
+
+# Description of the Flutter application.
+description: "A Flutter recipe application using TheMealDB API."
+
+# Prevent accidental publication to pub.dev.
+publish_to: 'none'
+
+# Application version and build number.
+version: 1.0.0+1
+
+
+# ==========================================================
+# SECTION 2: DART SDK REQUIREMENT
+# ==========================================================
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+
+# ==========================================================
+# SECTION 3: APPLICATION DEPENDENCIES
+# ==========================================================
+
+dependencies:
+
+  # Flutter framework.
+  flutter:
+    sdk: flutter
+
+  # Provides iOS-style icons.
+  cupertino_icons: ^1.0.8
+
+  # EXAM CHANGE HERE: API package.
+  # Used to retrieve recipes from TheMealDB.
+  http: ^1.6.0
+
+  # EXAM CHANGE HERE: Local storage package.
+  # Used to save and retrieve favorite recipe IDs.
+  shared_preferences: ^2.5.3
+
+
+# ==========================================================
+# SECTION 4: DEVELOPMENT DEPENDENCIES
+# ==========================================================
+
+dev_dependencies:
+
+  # Flutter testing framework.
+  flutter_test:
+    sdk: flutter
+
+  # Recommended Dart and Flutter lint rules.
+  flutter_lints: ^6.0.0
+
+
+# ==========================================================
+# SECTION 5: FLUTTER CONFIGURATION
+# ==========================================================
+
+flutter:
+
+  # Enable Material Design icons and widgets.
+  uses-material-design: true
+
+  # ========================================================
+  # EXAM CHANGE HERE: PROFILE PHOTOGRAPH
+  #
+  # The image must exist at:
+  # recipe_explorer/assets/images/profile.jpg
+  #
+  # Change this path if the photograph is renamed.
+  # ========================================================
+
+  assets:
+    - assets/images/profile.jpg
