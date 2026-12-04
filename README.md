@@ -10,7 +10,7 @@ This project was developed as an individual final project for the Mobile App Des
 
 ---
 
-## 📱 Key Features
+##  Key Features
 
 ### 1. Browse Food Categories
 - Explore different food categories, including Chicken, Beef, Seafood, Dessert, and more.
@@ -52,7 +52,7 @@ The About Screen displays the developer's name, student ID, profile photograph, 
 
 ---
 
-## 📸 Application Screenshots
+##  Application Screenshots
 
 ### Home Screen
 
@@ -80,7 +80,7 @@ Access recipes saved using the favorite button.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -95,7 +95,7 @@ Access recipes saved using the favorite button.
 
 ---
 
-## 🌐 API Integration
+##  API Integration
 
 Chef Shaif Book uses the free TheMealDB API to retrieve recipe information.
 
@@ -133,7 +133,7 @@ An internet connection is required to retrieve recipes from TheMealDB.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 recipe_explorer/
@@ -178,7 +178,7 @@ recipe_explorer/
 
 ---
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### Prerequisites
 
@@ -242,7 +242,7 @@ flutter analyze
 
 ---
 
-## 💾 Local Data Storage
+##  Local Data Storage
 
 The application uses SharedPreferences to store favorite recipe IDs locally.
 
@@ -272,7 +272,7 @@ Recipe details are retrieved from TheMealDB API when needed.
 
 ---
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
 This project demonstrates practical understanding of:
 
@@ -289,7 +289,7 @@ This project demonstrates practical understanding of:
 
 ---
 
-## 📌 Conclusion
+##  Conclusion
 
 Chef Shaif Book combines Flutter UI development, REST API integration, and local storage to create a practical recipe discovery application.
 
