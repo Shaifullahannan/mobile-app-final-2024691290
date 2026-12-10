@@ -12,3 +12,11 @@ GeneratedPluginRegistrant.java
 key.properties
 **/*.keystore
 **/*.jks
+# ==================================================
+# Android / Kotlin generated files
+# These files are automatically generated during builds.
+# They should not be uploaded to GitHub.
+# ==================================================
+
+# Ignore automatically generated Kotlin build files
+.kotlin/
