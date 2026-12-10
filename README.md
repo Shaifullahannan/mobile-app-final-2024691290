@@ -298,5 +298,36 @@ Through this project, users can discover meals, follow cooking instructions, and
 The project demonstrates core mobile application development concepts covered in the Mobile App Design course.
 
 ---
+## Project Testing and Verification
+
+Chef Shaif Book includes automated tests for important application features.
+
+### Features Tested
+- Category JSON parsing
+- Meal JSON parsing
+- Favorites storage
+- Recipe search
+- Application navigation
+
+### How to Run Tests
+
+Run all Flutter tests:
+
+```bash
+flutter test
+```
+
+Check the project for code issues:
+
+```bash
+flutter analyze
+```
+
+### Application Verification
+
+The application has been tested on a physical Android device.
+
+Main features include recipe browsing, searching, recipe details,
+favorites management, and an About Me screen.
 
 **Chef Shaif Book — Discover, Cook & Save Your Favorite Recipes.**
